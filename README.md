@@ -1,7 +1,7 @@
 # Classifying and Understanding Serious Adverse Reactions to NSAIDs in Dogs and Cats
 
 **QM 640 Data Analytics Capstone, Walsh College**
-Author: Harshit Saluja · Mentor: Pralhad Teggi
+Author: Harshit Saluja · Mentor: Dr. Pralhad Teggi
 
 This project analyzes U.S. FDA adverse event reports for nonsteroidal anti-inflammatory drugs (NSAIDs), the painkillers most commonly prescribed to dogs and cats. It identifies which report characteristics are associated with a report being classified as **serious**, and compares machine learning models that classify seriousness among submitted reports.
 
@@ -14,6 +14,7 @@ This project analyzes U.S. FDA adverse event reports for nonsteroidal anti-infla
 | File | What it is |
 |------|------------|
 | `Capstone_Analysis_Complete.ipynb` | **All analysis code**, in order: download, cleaning, EDA, RQ1–RQ4, model comparison, DeLong test, SHAP, assumption checks, sensitivity analysis, and the final-report additions (SHAP direction, spline comparison, adjustment for newer reports, confusion matrix) |
+| `score_reports.py` | Prototype batch-scoring script: trains the random forest on 2015–2023 reports, recalibrates to the latest serious rate, and returns each new report's probability, priority band (high, medium, low), and top three SHAP reasons |
 | `data/nsaid_reports_clean.csv` | The cleaned dataset: 29,219 reports, one row per report |
 | `data/cleaning_log.csv` | Number of reports remaining after each cleaning step |
 | `figures/` | Charts used in the reports |
@@ -62,7 +63,8 @@ All random steps use a fixed seed (42), and the data is sorted by report ID befo
 | Topic, data verification, synopsis | Synopsis (Oct 13) | Complete |
 | Data cleaning, EDA, RQ1–RQ4 analysis | Interim report (Oct 20) | Complete |
 | SHAP interpretation, model adjustment for newer reports, recommendations | Final report draft (Nov 10) | Complete |
-| Revisions after mentor feedback | Final report (Dec 13) | Pending |
+| Revisions after mentor feedback | Final report (Dec 8) | Complete |
+| Presentation of results | Final presentation | Complete |
 
 ---
 
